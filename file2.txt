@@ -1,1 +1,2 @@
 changes in File 2
+additional changes for stash

@@ -1,1 +1,2 @@
 changes in File 1
+additional changes for stash file2.txt
